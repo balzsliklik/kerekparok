@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kerékpárok</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="my-3">Kerékpárok</h1>
+
+      <div class="border rounded p-3 mb-4" id="statisztika">
+        <h2 class="h5">Statisztika</h2>
+        <div>Rekordok száma: <b id="statDarab"></b></div>
+        <div>Összes ár: <b id="statOsszeg"></b></div>
+        <div>Átlagár: <b id="statAtlag"></b></div>
+        <div>Elektromos kerékpárok száma: <b id="statElektromos"></b></div>
+      </div>
+
+      <h2 class="h5">Új kerékpár</h2>
+      <form class="mb-4">
+        <div class="row">
+          <div class="col-md-4 mb-2">
+            Kerékpár típusa:
+            <input class="form-control" type="text" id="input_tipus" />
+          </div>
+          <div class="col-md-4 mb-2">
+            Ár (Ft):
+            <input class="form-control" type="text" id="input_ar" />
+          </div>
+          <div class="col-md-4 mb-2">
+            Kerékméret (col):
+            <input class="form-control" type="text" id="input_kerekmeret" />
+          </div>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="input_elado" />
+          <label class="form-check-label" for="input_elado">Eladó</label>
+        </div>
+        <div class="form-check mb-2">
+          <input class="form-check-input" type="checkbox" id="input_elektromos" />
+          <label class="form-check-label" for="input_elektromos">Elektromos</label>
+        </div>
+        <div class="text-danger mb-2" id="hibak"></div>
+        <button id="kerekparFelvetele" class="btn btn-primary mb-3">Felvétel</button>
+      </form>
+
+      <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+          <thead>
+            <tr>
+              <th>Kerékpár típusa</th>
+              <th>Ár (Ft)</th>
+              <th>Eladó</th>
+              <th>Kerékméret (col)</th>
+              <th>Elektromos</th>
+              <th>Műveletek</th>
+            </tr>
+          </thead>
+          <tbody id="kerekparAdatok"></tbody>
+        </table>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

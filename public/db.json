@@ -1,0 +1,77 @@
+{
+  "kerekparok": [
+    {
+      "id": "1",
+      "tipus": "Trek Marlin 7 MTB",
+      "ar": 389991,
+      "elado": true,
+      "kerekmeret": 29,
+      "elektromos": false
+    },
+    {
+      "id": "2",
+      "tipus": "Cube Reaction Hybrid",
+      "ar": 799000,
+      "elado": true,
+      "kerekmeret": 29,
+      "elektromos": true
+    },
+    {
+      "id": "3",
+      "tipus": "Csepel Torpedo 3 városi",
+      "ar": 89990,
+      "elado": true,
+      "kerekmeret": 28,
+      "elektromos": false
+    },
+    {
+      "id": "4",
+      "tipus": "Pegas Clinea gyerek",
+      "ar": 54990,
+      "elado": false,
+      "kerekmeret": 20,
+      "elektromos": false
+    },
+    {
+      "id": "5",
+      "tipus": "Scott Sub Cross trekking",
+      "ar": 289000,
+      "elado": true,
+      "kerekmeret": 28,
+      "elektromos": false
+    },
+    {
+      "id": "6",
+      "tipus": "Kross Level Boost e-MTB",
+      "ar": 1149000,
+      "elado": false,
+      "kerekmeret": 27.5,
+      "elektromos": true
+    },
+    {
+      "id": "7",
+      "tipus": "Neuzer Ravenna 26 MTB",
+      "ar": 139990,
+      "elado": true,
+      "kerekmeret": 26,
+      "elektromos": false
+    },
+    {
+      "tipus": "nigger",
+      "ar": 2,
+      "elado": false,
+      "kerekmeret": 2,
+      "elektromos": false,
+      "id": "EOSAlwui0XE"
+    },
+    {
+      "tipus": "kurva anyad",
+      "ar": 3234234,
+      "elado": true,
+      "kerekmeret": 6,
+      "elektromos": true,
+      "id": "tkD2RIBQyfw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
